@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <section id="home">
+        <h1 id="title">Quiz App</h1>
+        <H3 id="sub-title">Learn JavaScript With Fun</H3>
+        <button id="start">Start Quiz</button>
+    </section>
+    <section id="quiz">
+        <h2>Web Development Quiz</h2>
+        <div class="right">
+            <h4>Total Questions: <span id="total">10</span></h4>
+            <div class="box">1</div>
+            <div class="box">2</div>
+            <div class="box">3</div>
+            <div class="box">4</div>
+            <div class="box">5</div>
+            <div class="box">6</div>
+            <div class="box">7</div>
+            <div class="box">8</div>
+            <div class="box">9</div>
+            <div class="box">10</div>
+            <div class="marked">
+                <p class="legend-title">LEGEND:</p>
+
+                <div class="legend-item">
+                    <div class="green"></div>
+                    <span>ANSWERED</span>
+                </div>
+
+                <div class="legend-item">
+                    <div class="orange"></div>
+                    <span>SKIPPED</span>
+                </div>
+            </div>
+        </div>
+        <div class="left">
+            <h4 id="Qu-no">1. Question</h4>
+            <p id="qu">what is full form of HTML?</p>
+            <input type="radio" name="option" id="op-1">
+            <label for="op-1" id="lb-1">Hyper Text Markup Language</label>
+            <input type="radio" name="option" id="op-2">
+            <label for="op-2" id="lb-2">Hyper style Markup Language</label>
+            <input type="radio" name="option" id="op-3">
+            <label for="op-3" id="lb-3">Hyper Text makeup Language</label>
+            <input type="radio" name="option" id="op-4">
+            <label for="op-4" id="lb-4">http Text makeup Language</label>
+        </div>
+        <div class="bottom">
+            <button id="skip">Skip</button>
+            <button id="next">Next</button>
+        </div>
+    </section>
+    <section id="result">
+        <h3 id="complete">🎉 Quiz Completed 🎉</h3>
+        <h4 id="score">🏆 Your Score :</h4>
+        <h3 id="mark">8/10</h3>
+        <h4 id="pr">Percentage: 80%</h4>
+        <p id="grade">Excellent work</p>
+        <button id="again"> Play Again</button>
+        <h4>Attempted : <span id="attempted">0</span></h4>
+        <h4>Skipped : <span id="skipped">0</span></h4>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
